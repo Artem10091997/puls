@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111214">
+  <meta name="description" content="Личный дневник питания, силовых, кардио и прогресса.">
+  <title>Пульс — личный дневник</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f8b855'/%3E%3Cpath d='M4 17h6l3-7 5 13 3-6h7' fill='none' stroke='%23191613' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#today"><span class="brand-mark" data-icon="pulse"></span><span>ПУЛЬС<small>Личный дневник</small></span></a>
+    <nav id="nav" aria-label="Разделы дневника"></nav>
+    <button class="nav-item settings" type="button" data-action="settings"><span data-icon="settings"></span><span>Настройки</span></button>
+    <div class="storage-note"><span data-icon="lock"></span> Данные в этом браузере</div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div id="breadcrumb" class="breadcrumb"></div><button class="icon-button mobile-settings" type="button" data-action="settings" aria-label="Настройки"><span data-icon="settings"></span></button><div class="date-control"><span data-icon="calendar"></span><label class="sr-only" for="active-date">Дата дневника</label><input id="active-date" type="date" min="1900-01-01" max="9999-12-31"></div></header>
+    <main id="main"><p class="muted">Открываем дневник…</p></main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><h2 id="dialog-title"></h2><button class="icon-button" type="button" data-action="close" aria-label="Закрыть"><span data-icon="close"></span></button></div>
+    <div id="dialog-body"></div>
+  </dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
